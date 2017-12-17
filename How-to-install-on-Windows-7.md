@@ -6,4 +6,7 @@
 
 ![Device manager before Zadig](https://user-images.githubusercontent.com/5830947/34083837-f476c4d2-e376-11e7-8963-5989b079aef7.png)
 
+3) Install and run the zadig application. http://zadig.akeo.ie/ You should be able to find the "Peaberry SDR (Inteface 0)" as shown on the following screenshot. Please make sure that your USB ID matches the one on the screenshot.
+
+![Zadig before install](https://user-images.githubusercontent.com/5830947/34083843-149d9fec-e377-11e7-963e-9727f98b6e0f.png)
 
