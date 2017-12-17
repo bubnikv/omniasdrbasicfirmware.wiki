@@ -28,5 +28,10 @@ and the zadig application will show the WinUSB driver as the currently installed
 
 6) Install the latest version of http://hdsdr.de/
 
-7) Install ExtIO_Omnia.dll and libusb-1.0.dll from the latest extio package for the Omnia SDR by OK1IAK https://github.com/bubnikv/ExtIO_Omnia/releases
+7) Install ExtIO_Omnia.dll and libusb-1.0.dll from the latest extio package for the Omnia SDR by OK1IAK https://github.com/bubnikv/ExtIO_Omnia/releases . The HDSDR install directory should now contain the following files:
 
+![HDSDR dir](https://user-images.githubusercontent.com/5830947/34083883-be4b87f2-e377-11e7-9da9-b5b1ec9e7339.png)
+
+8) Start HDSDR, set the local frequency, switch to CW and start transmitting. Warning, there is a bug, you need to switch the Iambic mode before the Iambic mode gets set for the first time.
+
+![HDSDR running](https://user-images.githubusercontent.com/5830947/34083895-f81dd07a-e377-11e7-8502-c5dbe18a8437.png)
