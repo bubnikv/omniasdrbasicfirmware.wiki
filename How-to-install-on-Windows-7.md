@@ -10,3 +10,11 @@
 
 ![Zadig before install](https://user-images.githubusercontent.com/5830947/34083843-149d9fec-e377-11e7-963e-9727f98b6e0f.png)
 
+4) Select the "WinUSB" driver as the target driver to be installed for the "Peaberry SDR (Interface 0)" device and press "Install Driver". You may likely get a warning
+
+![install warning](https://user-images.githubusercontent.com/5830947/34083850-2cca0fce-e377-11e7-8c9e-ff40bd0d0927.png)
+
+Just confirm and with a bit of luck you will get a confirmation.
+
+![confirmation](https://user-images.githubusercontent.com/5830947/34083853-3883c7d8-e377-11e7-99fc-377ca50802c9.png)
+
