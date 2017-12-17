@@ -18,3 +18,7 @@ Just confirm and with a bit of luck you will get a confirmation.
 
 ![confirmation](https://user-images.githubusercontent.com/5830947/34083853-3883c7d8-e377-11e7-99fc-377ca50802c9.png)
 
+and the zadig application will show the WinUSB driver as the currently installed for the "Peaberry SDR (Interface 0)" device.
+
+![zadig confirmation](https://user-images.githubusercontent.com/5830947/34083861-4bf33f42-e377-11e7-91ef-b4d5e19d9521.png)
+
