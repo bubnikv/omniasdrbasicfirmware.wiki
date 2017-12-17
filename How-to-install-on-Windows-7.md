@@ -28,7 +28,7 @@ and the zadig application will show the WinUSB driver as the currently installed
 
 6) Install the latest version of http://hdsdr.de/
 
-7) Install ExtIO_Omnia.dll and libusb-1.0.dll from the latest extio package for the Omnia SDR by OK1IAK https://github.com/bubnikv/ExtIO_Omnia/releases . The HDSDR install directory should now contain the following files:
+7) Download the latest ExtIO package for the Omnia SDR by OK1IAK from https://github.com/bubnikv/ExtIO_Omnia/releases, extract and copy ExtIO_Omnia.dll and libusb-1.0.dll into the HDSDR installation directory, which is usually "C:\Program Files\HDSDR" or "C:\Program Files (x86)\HDSDR". The HDSDR install directory should now contain the following files:
 
 ![HDSDR dir](https://user-images.githubusercontent.com/5830947/34083883-be4b87f2-e377-11e7-9da9-b5b1ec9e7339.png)
 
