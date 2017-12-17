@@ -22,3 +22,11 @@ and the zadig application will show the WinUSB driver as the currently installed
 
 ![zadig confirmation](https://user-images.githubusercontent.com/5830947/34083861-4bf33f42-e377-11e7-91ef-b4d5e19d9521.png)
 
+5) Open the device manager and confirm that the Peaberry SDR (Interface 0) pops up under "Universal Serial Bus devices".
+
+![devmgr installed](https://user-images.githubusercontent.com/5830947/34083872-85c0f1c4-e377-11e7-8c54-404a44b12a7d.png)
+
+6) Install the latest version of http://hdsdr.de/
+
+7) Install ExtIO_Omnia.dll and libusb-1.0.dll from the latest extio package for the Omnia SDR by OK1IAK https://github.com/bubnikv/ExtIO_Omnia/releases
+
